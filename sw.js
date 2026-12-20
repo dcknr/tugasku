@@ -1,6 +1,6 @@
 // Service worker TugasKu — supaya bisa diinstal & dibuka offline.
 // Naikkan versi CACHE setiap kali deploy perubahan besar.
-const CACHE = 'tugasku-v1';
+const CACHE = 'tugasku-v2';
 const ASSETS = [
   './', './index.html', './app.js', './firebase-config.js', './manifest.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png'
